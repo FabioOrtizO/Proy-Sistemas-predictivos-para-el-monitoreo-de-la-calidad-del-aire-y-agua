@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36291109/README.md)
+[README (1).md](https://github.com/user-attachments/files/36295882/README.1.md)
 # Sistemas predictivos para el monitoreo de la calidad del aire y agua
 
 Código y resultados del proyecto de grado **«Sistemas predictivos para el monitoreo de la calidad del aire y agua: modelos de alerta temprana basados en series temporales y aprendizaje automático»**.
@@ -19,11 +19,11 @@ El proyecto entrega el componente analítico de un sistema de alerta temprana de
 | `1. Proyecto de Grado - Consolidacion- ajuste.ipynb` | Cuaderno 1 | Descarga mensual del SISAIRE, reparación de los días omitidos, reconstrucción de los valores de 2022 y 2023, integración y control de calidad; consolidación de los datos del SIRH. |
 | `2. Proyecto de Grado - EDA.ipynb` | Cuaderno 2 | Análisis exploratorio: selección de departamentos, series diarias, comparación con la norma, patrones temporales, meteorología, episodios de PM2.5 alto y calidad del agua. |
 | `3. Proyecto de Grado - Modelado.ipynb` | Cuaderno 3 | Persistencia, ARIMA y ARIMAX, Prophet, LSTM y PatchTST (local y global); experimentos de periodo de entrenamiento y periodo atípico; evaluación y métricas de alerta. |
-| `resultados/resultados_modelos_final.csv` | Cuaderno 3 | MAE, RMSE, MAPE, R² y mejora frente a la persistencia, por modelo y departamento (Tabla B1 del documento). |
-| `resultados/resultados_alerta.csv` | Cuaderno 3 | Umbral (percentil 80), días altos, avisos, precisión, sensibilidad y F1. |
-| `resultados/pronosticos_final.csv` | Cuaderno 3 | Pronósticos diarios de cada modelo en el periodo de prueba (julio a diciembre de 2025). |
-| `resultados/resultados_grid_configuraciones.csv` | Cuaderno 3 | Resultados de los experimentos de periodo de entrenamiento y periodo atípico. |
-| `resultados/anomalia_feb_may_2024.csv` | Cuaderno 2 | PM2.5 medio de febrero a mayo por año y razón del periodo de 2024. |
+| `resultados_modelos_final.csv` | Cuaderno 3 | MAE, RMSE, MAPE, R² y mejora frente a la persistencia, por modelo y departamento (Tabla B1 del documento). |
+| `resultados_alerta.csv` | Cuaderno 3 | Umbral (percentil 80), días altos, avisos, precisión, sensibilidad y F1. |
+| `pronosticos_final.csv` | Cuaderno 3 | Pronósticos diarios de cada modelo en el periodo de prueba (julio a diciembre de 2025). |
+| `resultados_grid_configuraciones.csv` | Cuaderno 3 | Resultados de los experimentos de periodo de entrenamiento y periodo atípico. |
+| `anomalia_feb_may_2024.csv` | Cuaderno 2 | PM2.5 medio de febrero a mayo por año y razón del periodo de 2024. |
 
 Los cuadernos se ejecutan en orden: cada uno guarda sus productos en archivos que consume el siguiente. Fueron desarrollados en Google Colab.
 
